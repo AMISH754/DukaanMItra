@@ -1,0 +1,6 @@
+{
+  "name": "DukaanMitra",
+  "description": "Voice-first AI business management application for Indian kirana shops with Supabase PostgreSQL, Digital Khata, Inventory, Sales, and Analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
